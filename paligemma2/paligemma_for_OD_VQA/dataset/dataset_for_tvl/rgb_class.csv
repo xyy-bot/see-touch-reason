@@ -1,0 +1,149 @@
+class,label,dict
+cola can,full,rgb_img/image_051.jpg
+cola can,full,rgb_img/image_052.jpg
+cola can,full,rgb_img/image_053.jpg
+cola can,full,rgb_img/image_054.jpg
+cola can,empty,rgb_img/image_055.jpg
+cola can,empty,rgb_img/image_056.jpg
+cola can,empty,rgb_img/image_057.jpg
+cola can,empty,rgb_img/image_072.jpg
+cola can,empty,rgb_img/image_073.jpg
+cola can,empty,rgb_img/image_074.jpg
+cola can,empty,rgb_img/image_075.jpg
+cola can,empty,rgb_img/image_076.jpg
+cola can,full,rgb_img/image_083.jpg
+cola can,full,rgb_img/image_084.jpg
+cola can,full,rgb_img/image_085.jpg
+cola can,full,rgb_img/image_086.jpg
+cola can,full,rgb_img/image_087.jpg
+green bell pepper,fake,rgb_img/image_009.jpg
+green bell pepper,fake,rgb_img/image_010.jpg
+green bell pepper,fake,rgb_img/image_011.jpg
+green bell pepper,fake,rgb_img/image_012.jpg
+green bell pepper,real,rgb_img/image_039.jpg
+green bell pepper,real,rgb_img/image_040.jpg
+green bell pepper,real,rgb_img/image_041.jpg
+green bell pepper,real,rgb_img/image_042.jpg
+green bell pepper,real,rgb_img/image_105.jpg
+green bell pepper,real,rgb_img/image_106.jpg
+green bell pepper,real,rgb_img/image_107.jpg
+green bell pepper,fake,rgb_img/image_146.jpg
+green bell pepper,fake,rgb_img/image_147.jpg
+green bell pepper,fake,rgb_img/image_148.jpg
+green bell pepper,fake,rgb_img/image_149.jpg
+lemon,fake,rgb_img/image_016.jpg
+lemon,fake,rgb_img/image_017.jpg
+lemon,real,rgb_img/image_029.jpg
+lemon,real,rgb_img/image_030.jpg
+lemon,real,rgb_img/image_031.jpg
+lemon,real,rgb_img/image_032.jpg
+lemon,real,rgb_img/image_098.jpg
+lemon,real,rgb_img/image_099.jpg
+lemon,real,rgb_img/image_100.jpg
+lemon,fake,rgb_img/image_138.jpg
+lemon,fake,rgb_img/image_139.jpg
+lemon,fake,rgb_img/image_140.jpg
+lemon,fake,rgb_img/image_141.jpg
+water bottle,empty,rgb_img/image_058.jpg
+water bottle,empty,rgb_img/image_059.jpg
+water bottle,empty,rgb_img/image_060.jpg
+water bottle,empty,rgb_img/image_061.jpg
+water bottle,empty,rgb_img/image_062.jpg
+water bottle,empty,rgb_img/image_063.jpg
+water bottle,empty,rgb_img/image_064.jpg
+water bottle,full,rgb_img/image_065.jpg
+water bottle,full,rgb_img/image_066.jpg
+water bottle,full,rgb_img/image_067.jpg
+water bottle,full,rgb_img/image_068.jpg
+water bottle,full,rgb_img/image_069.jpg
+water bottle,full,rgb_img/image_070.jpg
+water bottle,full,rgb_img/image_071.jpg
+eggplant,fake,rgb_img/image_018.jpg
+eggplant,fake,rgb_img/image_019.jpg
+eggplant,fake,rgb_img/image_020.jpg
+eggplant,real,rgb_img/image_047.jpg
+eggplant,real,rgb_img/image_048.jpg
+eggplant,real,rgb_img/image_049.jpg
+eggplant,real,rgb_img/image_050.jpg
+eggplant,real,rgb_img/image_088.jpg
+eggplant,real,rgb_img/image_089.jpg
+eggplant,real,rgb_img/image_090.jpg
+eggplant,real,rgb_img/image_091.jpg
+eggplant,fake,rgb_img/image_134.jpg
+eggplant,fake,rgb_img/image_135.jpg
+eggplant,fake,rgb_img/image_136.jpg
+eggplant,fake,rgb_img/image_137.jpg
+garlic,fake,rgb_img/image_142.jpg
+garlic,fake,rgb_img/image_143.jpg
+garlic,fake,rgb_img/image_144.jpg
+garlic,fake,rgb_img/image_145.jpg
+garlic,real,rgb_img/image_150.jpg
+garlic,real,rgb_img/image_151.jpg
+garlic,real,rgb_img/image_152.jpg
+garlic,real,rgb_img/image_153.jpg
+potato,real,rgb_img/image_101.jpg
+potato,real,rgb_img/image_102.jpg
+potato,real,rgb_img/image_103.jpg
+potato,real,rgb_img/image_104.jpg
+potato,fake,rgb_img/image_125.jpg
+potato,fake,rgb_img/image_126.jpg
+potato,fake,rgb_img/image_127.jpg
+potato,fake,rgb_img/image_128.jpg
+cucumber,fake,rgb_img/image_005.jpg
+cucumber,fake,rgb_img/image_006.jpg
+cucumber,real,rgb_img/image_021.jpg
+cucumber,real,rgb_img/image_022.jpg
+cucumber,real,rgb_img/image_023.jpg
+cucumber,real,rgb_img/image_092.jpg
+cucumber,real,rgb_img/image_093.jpg
+cucumber,real,rgb_img/image_094.jpg
+cucumber,real,rgb_img/image_095.jpg
+cucumber,fake,rgb_img/image_121.jpg
+cucumber,fake,rgb_img/image_122.jpg
+cucumber,fake,rgb_img/image_123.jpg
+cucumber,fake,rgb_img/image_124.jpg
+red bell pepper,fake,rgb_img/image_013.jpg
+red bell pepper,fake,rgb_img/image_014.jpg
+red bell pepper,fake,rgb_img/image_015.jpg
+red bell pepper,real,rgb_img/image_043.jpg
+red bell pepper,real,rgb_img/image_044.jpg
+red bell pepper,real,rgb_img/image_045.jpg
+red bell pepper,real,rgb_img/image_046.jpg
+red bell pepper,real,rgb_img/image_108.jpg
+red bell pepper,real,rgb_img/image_109.jpg
+red bell pepper,real,rgb_img/image_110.jpg
+red bell pepper,fake,rgb_img/image_115.jpg
+red bell pepper,fake,rgb_img/image_116.jpg
+red bell pepper,fake,rgb_img/image_117.jpg
+banana,fake,rgb_img/image_001.jpg
+banana,fake,rgb_img/image_002.jpg
+banana,fake,rgb_img/image_003.jpg
+banana,fake,rgb_img/image_004.jpg
+banana,real,rgb_img/image_033.jpg
+banana,real,rgb_img/image_034.jpg
+banana,real,rgb_img/image_035.jpg
+banana,real,rgb_img/image_036.jpg
+banana,real,rgb_img/image_037.jpg
+banana,real,rgb_img/image_038.jpg
+banana,fake,rgb_img/image_129.jpg
+banana,fake,rgb_img/image_130.jpg
+banana,fake,rgb_img/image_131.jpg
+banana,fake,rgb_img/image_132.jpg
+banana,fake,rgb_img/image_133.jpg
+tomato,fake,rgb_img/image_007.jpg
+tomato,fake,rgb_img/image_008.jpg
+tomato,real,rgb_img/image_024.jpg
+tomato,real,rgb_img/image_025.jpg
+tomato,real,rgb_img/image_026.jpg
+tomato,real,rgb_img/image_027.jpg
+tomato,fake,rgb_img/image_028.jpg
+tomato,real,rgb_img/image_096.jpg
+tomato,real,rgb_img/image_097.jpg
+tomato,fake,rgb_img/image_118.jpg
+tomato,fake,rgb_img/image_119.jpg
+tomato,fake,rgb_img/image_120.jpg
+tomato,real,rgb_img/image_159.jpg
+tomato,real,rgb_img/image_160.jpg
+tomato,real,rgb_img/image_161.jpg
+tomato,real,rgb_img/image_162.jpg
+tomato,real,rgb_img/image_163.jpg

@@ -69,7 +69,7 @@ def parse_folder_name(folder_name):
 # User configuration
 # ---------------------------
 dataset_dir = './validation'  # Directory containing your subfolders (e.g., "empty_cola_can_0", "real_potato_1", etc.)
-output_jsonl = 'annotation_for_paligemma_valid.jsonl'  # Output JSONL file
+output_jsonl = 'valid_vqa_v2_T_C.jsonl'  # Output JSONL file
 
 # ---------------------------
 # Build JSONL records
@@ -95,14 +95,21 @@ for folder in os.listdir(dataset_dir):
 
         # Build the prefix text based on authenticity.
         if authenticity in ['empty', 'full']:
-            prefix_text = (f"Describe the tactile image for {class_label} regarding surface property, "
-                           f"and tell me if it's full or empty as it underwent {deformation} when grasping.")
+            prefix_text = (f"Describe the tactile image regarding surface property, and tell me if it's full or empty. ")
         elif authenticity in ['real', 'fake']:
-            prefix_text = (f"Describe the tactile image for {class_label} and tell me if it's real or fake "
-                           f"as it underwent {deformation} when grasping.")
+            prefix_text = (f"Describe the tactile image regarding surface property, and tell me if it's real or fake. ")
         else:
             prefix_text = (f"Describe the tactile image for {class_label} and tell me it's {authenticity} "
                            f"as it underwent {deformation} when grasping.")
+#        if authenticity in ['empty', 'full']:
+#            prefix_text = (f"Describe the tactile image for {class_label} regarding surface property, "
+#                           f"and tell me if it's full or empty as it underwent {deformation} when grasping.")
+#        elif authenticity in ['real', 'fake']:
+#            prefix_text = (f"Describe the tactile image for {class_label} regarding surface property, "
+#                           f"and tell me if it's real or fake as it underwent {deformation} when grasping.")
+#        else:
+#            prefix_text = (f"Describe the tactile image for {class_label} and tell me it's {authenticity} "
+#                           f"as it underwent {deformation} when grasping.")
 
         # Get a sorted list of all JPG files in the folder.
         image_files = sorted([f for f in os.listdir(folder_path) if f.lower().endswith('.jpg')])

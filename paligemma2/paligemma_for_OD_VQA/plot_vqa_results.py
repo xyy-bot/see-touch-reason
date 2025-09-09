@@ -91,7 +91,7 @@ def compute_metrics(results):
 with open("inference_results_10epoch_manually_split.json", "r") as f:
     paligemma_results = json.load(f)
 
-with open("llava_inference_result.json", "r") as f:
+with open("with_authenticity_tactile_vision_my_ft_custom_eval_data_with_authenticity.json", "r") as f:
     llava_results = json.load(f)
 
 # --- Compute Metrics for Each Model ---
@@ -146,5 +146,5 @@ autolabel1(rects1)
 autolabel(rects2)
 
 plt.tight_layout()
-plt.savefig("vqa_results_llava_pali.png", dpi=600)
+# plt.savefig("vqa_results_llava_pali.png", dpi=600)
 plt.show()

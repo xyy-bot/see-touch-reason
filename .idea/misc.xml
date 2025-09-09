@@ -3,5 +3,5 @@
   <component name="Black">
     <option name="sdkName" value="lmms-finetune" />
   </component>
-  <component name="ProjectRootManager" version="2" project-jdk-name="pinn" project-jdk-type="Python SDK" />
+  <component name="ProjectRootManager" version="2" project-jdk-name="mms_bridge" project-jdk-type="Python SDK" />
 </project>
