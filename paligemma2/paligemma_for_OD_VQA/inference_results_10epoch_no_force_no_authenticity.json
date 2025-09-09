@@ -1,0 +1,3132 @@
+[
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "smooth, a few small dots, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "rough, dense groove, directional ridges.",
+    "generated": "rough, dense groove, directional ridges."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "slightly rough, sparse dimples, no texture.",
+    "generated": "slightly rough, sparse dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, no texture.",
+    "generated": "mostly smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for banana regarding surface property. ",
+    "ground_truth": "smooth, a rising edge, no texture.",
+    "generated": "smooth, a rising edge, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for potato regarding surface property. ",
+    "ground_truth": "rough, small indentations, wrinkled texture.",
+    "generated": "rough, small indentations, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for garlic regarding surface property. ",
+    "ground_truth": "mostly smooth, no bumps, few small ridges.",
+    "generated": "mostly smooth, no bumps, few small ridges."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for red bell pepper regarding surface property. ",
+    "ground_truth": "smooth, a few small dots, wrinkled texture.",
+    "generated": "smooth, a few small dots, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, evenly distributed bumps, grid-like texture.",
+    "generated": "rough, evenly distributed bumps, grid-like texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "sparse dots, uneven, not texture.",
+    "generated": "sparse dots, uneven, not texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "mostly smooth, a few small dimples, no texture.",
+    "generated": "mostly smooth, a few small dimples, no texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for green bell pepper regarding surface property. ",
+    "ground_truth": "smooth, no bumps, wrinkled texture.",
+    "generated": "smooth, no bumps, wrinkled texture."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for tomato regarding surface property. ",
+    "ground_truth": "mostly smooth, uneven, a few sparse dots.",
+    "generated": "mostly smooth, uneven, a few sparse dots."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for eggplant regarding surface property. ",
+    "ground_truth": "smooth, uniform, no texture.",
+    "generated": "smooth, uniform, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "rough, uneven, a few grooves.",
+    "generated": "rough, uneven, a few grooves."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cucumber regarding surface property. ",
+    "ground_truth": "smooth, slightly bumpy, no texture.",
+    "generated": "smooth, slightly bumpy, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for cola can regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for water bottle regarding surface property. ",
+    "ground_truth": "smooth, no bumps, no texture.",
+    "generated": "smooth, no bumps, no texture."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  },
+  {
+    "question": "Describe the tactile image for lemon regarding surface property. ",
+    "ground_truth": "rough, highly bumpy, many grainy dots.",
+    "generated": "rough, highly bumpy, many grainy dots."
+  }
+]
