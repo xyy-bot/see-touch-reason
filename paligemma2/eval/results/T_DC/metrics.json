@@ -1,0 +1,94 @@
+{
+  "case": "T_DC",
+  "num_samples": 626,
+  "surface_coverage": 1.0,
+  "surface_exact_accuracy": 0.8753993610223643,
+  "surface_token_precision": 0.9490681576144835,
+  "surface_token_recall": 0.9474440894568691,
+  "surface_token_f1": 0.9477762564024544,
+  "auth_coverage": 1.0,
+  "auth_accuracy": 0.8817891373801917,
+  "auth_macro_precision": 0.7875061046323371,
+  "auth_macro_recall": 0.8265583926469422,
+  "auth_macro_f1": 0.8048836734512286,
+  "auth_weighted_precision": 0.8892007185878649,
+  "auth_weighted_recall": 0.8817891373801917,
+  "auth_weighted_f1": 0.8847539242019716,
+  "auth_labels": [
+    "empty",
+    "fake",
+    "full",
+    "real"
+  ],
+  "auth_classification_report": {
+    "empty": {
+      "precision": 0.48,
+      "recall": 0.5853658536585366,
+      "f1-score": 0.5274725274725275,
+      "support": 41.0
+    },
+    "fake": {
+      "precision": 0.9144981412639405,
+      "recall": 0.8817204301075269,
+      "f1-score": 0.8978102189781022,
+      "support": 279.0
+    },
+    "full": {
+      "precision": 0.8148148148148148,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.8627450980392157,
+      "support": 48.0
+    },
+    "real": {
+      "precision": 0.9407114624505929,
+      "recall": 0.9224806201550387,
+      "f1-score": 0.9315068493150684,
+      "support": 258.0
+    },
+    "accuracy": 0.8817891373801917,
+    "macro avg": {
+      "precision": 0.7875061046323371,
+      "recall": 0.8265583926469422,
+      "f1-score": 0.8048836734512286,
+      "support": 626.0
+    },
+    "weighted avg": {
+      "precision": 0.8892007185878649,
+      "recall": 0.8817891373801917,
+      "f1-score": 0.8847539242019716,
+      "support": 626.0
+    }
+  },
+  "auth_confusion_matrix_labels": [
+    "empty",
+    "fake",
+    "full",
+    "real"
+  ],
+  "auth_confusion_matrix": [
+    [
+      24,
+      12,
+      3,
+      2
+    ],
+    [
+      17,
+      246,
+      5,
+      11
+    ],
+    [
+      1,
+      1,
+      44,
+      2
+    ],
+    [
+      8,
+      10,
+      2,
+      238
+    ]
+  ]
+}

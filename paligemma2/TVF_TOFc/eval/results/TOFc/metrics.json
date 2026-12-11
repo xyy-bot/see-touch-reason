@@ -1,0 +1,148 @@
+{
+  "num_samples": 626,
+  "authenticity": {
+    "accuracy": 0.9233226837060703,
+    "macro_f1": 0.9547230263342795,
+    "coverage": 1.0,
+    "per_class": {
+      "empty": {
+        "support": 41,
+        "correct": 41,
+        "f1": 1.0
+      },
+      "fake": {
+        "support": 279,
+        "correct": 275,
+        "f1": 0.919732441471572
+      },
+      "full": {
+        "support": 48,
+        "correct": 48,
+        "f1": 1.0
+      },
+      "real": {
+        "support": 258,
+        "correct": 214,
+        "f1": 0.8991596638655462
+      }
+    }
+  },
+  "final_label": {
+    "accuracy": 0.9233226837060703,
+    "macro_f1": 0.932901500245218,
+    "coverage": 1.0,
+    "per_class": {
+      "empty_cola_can": {
+        "support": 27,
+        "correct": 27,
+        "f1": 1.0
+      },
+      "empty_water_bottle": {
+        "support": 14,
+        "correct": 14,
+        "f1": 1.0
+      },
+      "fake_banana": {
+        "support": 30,
+        "correct": 30,
+        "f1": 1.0
+      },
+      "fake_cucumber": {
+        "support": 27,
+        "correct": 27,
+        "f1": 0.7941176470588235
+      },
+      "fake_eggplant": {
+        "support": 27,
+        "correct": 27,
+        "f1": 1.0
+      },
+      "fake_garlic": {
+        "support": 42,
+        "correct": 40,
+        "f1": 0.975609756097561
+      },
+      "fake_green_bell_pepper": {
+        "support": 30,
+        "correct": 29,
+        "f1": 0.9508196721311475
+      },
+      "fake_lemon": {
+        "support": 36,
+        "correct": 36,
+        "f1": 0.8674698795180723
+      },
+      "fake_potato": {
+        "support": 26,
+        "correct": 25,
+        "f1": 0.9615384615384616
+      },
+      "fake_red_bell_pepper": {
+        "support": 31,
+        "correct": 31,
+        "f1": 0.7948717948717948
+      },
+      "fake_tomato": {
+        "support": 30,
+        "correct": 30,
+        "f1": 1.0
+      },
+      "full_cola_can": {
+        "support": 31,
+        "correct": 31,
+        "f1": 1.0
+      },
+      "full_water_bottle": {
+        "support": 17,
+        "correct": 17,
+        "f1": 1.0
+      },
+      "real_banana": {
+        "support": 19,
+        "correct": 19,
+        "f1": 1.0
+      },
+      "real_cucumber": {
+        "support": 36,
+        "correct": 22,
+        "f1": 0.7586206896551724
+      },
+      "real_eggplant": {
+        "support": 10,
+        "correct": 10,
+        "f1": 1.0
+      },
+      "real_garlic": {
+        "support": 24,
+        "correct": 24,
+        "f1": 0.96
+      },
+      "real_green_bell_pepper": {
+        "support": 41,
+        "correct": 39,
+        "f1": 0.9629629629629629
+      },
+      "real_lemon": {
+        "support": 34,
+        "correct": 23,
+        "f1": 0.8070175438596491
+      },
+      "real_potato": {
+        "support": 30,
+        "correct": 29,
+        "f1": 0.9666666666666667
+      },
+      "real_red_bell_pepper": {
+        "support": 37,
+        "correct": 21,
+        "f1": 0.7241379310344828
+      },
+      "real_tomato": {
+        "support": 27,
+        "correct": 27,
+        "f1": 1.0
+      }
+    }
+  },
+  "surface_exact_match": 0.9233226837060703
+}

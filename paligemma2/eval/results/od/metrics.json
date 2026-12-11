@@ -1,0 +1,11 @@
+{
+  "num_images": 60,
+  "images_with_retained_targets": 58,
+  "excluded_classes": [
+    "beer can",
+    "soft roller"
+  ],
+  "map50_95": 0.9411470789936134,
+  "map50": 0.9846984698469844,
+  "map75": 0.9846984698469844
+}

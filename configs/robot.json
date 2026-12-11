@@ -1,0 +1,21 @@
+{
+  "robot_ip": "192.168.1.254",
+  "arduino_port": "/dev/ttyACM0",
+  "arduino_baud_rate": 115200,
+  "arduino_sampling_interval": 0.001,
+  "gelsight_source": 6,
+  "gelsight_sampling_interval": 0.05,
+  "hand_eye_config": "../handeye_calibration/hand_eye.yaml",
+  "initial_joint_pos": [
+    1.522908091545105,
+    -1.697742601434225,
+    1.2162626425372522,
+    -1.0899294179729004,
+    -1.5653265158282679,
+    -0.049312893544332326
+  ],
+  "object_depth_m": 0.4,
+  "approach_x_offset": 0.009,
+  "approach_y_offset": 0.009,
+  "grasp_z": 0.23
+}

@@ -1,0 +1,16 @@
+numpy>=1.24
+Pillow>=9
+torch>=2.4
+torchvision
+transformers>=4.57.1,<5
+peft>=0.18,<0.19
+accelerate
+sentencepiece
+tensorboard
+opencv-python
+pyrealsense2
+pyserial
+ur-rtde
+PyYAML
+matplotlib
+supervision>=0.23,<0.28

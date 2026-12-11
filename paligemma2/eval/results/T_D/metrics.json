@@ -1,0 +1,9 @@
+{
+  "case": "T_D",
+  "num_samples": 626,
+  "surface_coverage": 1.0,
+  "surface_exact_accuracy": 0.8450479233226837,
+  "surface_token_precision": 0.9318690095846643,
+  "surface_token_recall": 0.9310436634717784,
+  "surface_token_f1": 0.9308788478117554
+}

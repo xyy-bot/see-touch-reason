@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.pytest_cache/
+/build/
+/dist/
+/runs/
+/paligemma2/checkpoints/trained/
+/paligemma2/TVF_TOFc/checkpoints/
+/vqvae_for_force/checkpoints/trained/
+**/eval/results/**/latest/
+/configs/*.local.json
+/configs/*.local.yaml

@@ -1,0 +1,17 @@
+{
+  "model_id": "google/paligemma2-3b-pt-224",
+  "adapter": "../paligemma2/checkpoints/TOF_FULL",
+  "force_checkpoint": "../vqvae_for_force/checkpoints/force_vqvae_robot.pth",
+  "device": "auto",
+  "dtype": "auto",
+  "location_token_order": "yxyx",
+  "location_scale": 1024,
+  "vision_tokens": 256,
+  "reasoning_tokens": 160,
+  "force_preprocessing": {
+    "force_threshold": 2.0,
+    "pre_offset": 2,
+    "clip_length": 1200,
+    "scale_factor": 100.0
+  }
+}

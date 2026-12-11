@@ -1,0 +1,94 @@
+{
+  "case": "TO_DC",
+  "num_samples": 626,
+  "surface_coverage": 1.0,
+  "surface_exact_accuracy": 0.9712460063897763,
+  "surface_token_precision": 0.9847444089456868,
+  "surface_token_recall": 0.9855431309904155,
+  "surface_token_f1": 0.9850017749378771,
+  "auth_coverage": 1.0,
+  "auth_accuracy": 0.9568690095846646,
+  "auth_macro_precision": 0.9324068230205416,
+  "auth_macro_recall": 0.9337448056119722,
+  "auth_macro_f1": 0.9325550795104943,
+  "auth_weighted_precision": 0.9572336297973835,
+  "auth_weighted_recall": 0.9568690095846646,
+  "auth_weighted_f1": 0.9568946280720747,
+  "auth_labels": [
+    "empty",
+    "fake",
+    "full",
+    "real"
+  ],
+  "auth_classification_report": {
+    "empty": {
+      "precision": 0.8636363636363636,
+      "recall": 0.926829268292683,
+      "f1-score": 0.8941176470588236,
+      "support": 41.0
+    },
+    "fake": {
+      "precision": 0.9711191335740073,
+      "recall": 0.96415770609319,
+      "f1-score": 0.9676258992805755,
+      "support": 279.0
+    },
+    "full": {
+      "precision": 0.9333333333333333,
+      "recall": 0.875,
+      "f1-score": 0.9032258064516129,
+      "support": 48.0
+    },
+    "real": {
+      "precision": 0.9615384615384616,
+      "recall": 0.9689922480620154,
+      "f1-score": 0.9652509652509652,
+      "support": 258.0
+    },
+    "accuracy": 0.9568690095846646,
+    "macro avg": {
+      "precision": 0.9324068230205416,
+      "recall": 0.9337448056119722,
+      "f1-score": 0.9325550795104943,
+      "support": 626.0
+    },
+    "weighted avg": {
+      "precision": 0.9572336297973835,
+      "recall": 0.9568690095846646,
+      "f1-score": 0.9568946280720747,
+      "support": 626.0
+    }
+  },
+  "auth_confusion_matrix_labels": [
+    "empty",
+    "fake",
+    "full",
+    "real"
+  ],
+  "auth_confusion_matrix": [
+    [
+      38,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      269,
+      0,
+      10
+    ],
+    [
+      6,
+      0,
+      42,
+      0
+    ],
+    [
+      0,
+      8,
+      0,
+      250
+    ]
+  ]
+}
